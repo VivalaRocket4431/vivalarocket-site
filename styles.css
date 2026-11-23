@@ -110,3 +110,6 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
   .about figure { max-width: 380px; }
   .site-header { position: static; }
 }
+.edu { padding-left: 1.2rem; margin: 0 0 2.5rem; }
+.edu li { margin-bottom: .5rem; }
+.stats { grid-template-columns: 1fr 1fr; }
