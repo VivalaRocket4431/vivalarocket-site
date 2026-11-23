@@ -61,7 +61,8 @@ h3 a { color: inherit; }
 .paths { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
 .paths a { display: block; height: 100%; padding: 1.1rem 1.2rem; border: 2px solid rgba(255,255,255,.25); border-radius: var(--radius); color: #fff; text-decoration: none; transition: border-color .15s, background .15s; }
 .paths a:hover, .paths a:focus-visible { border-color: var(--gold); background: rgba(252,191,73,.08); }
-.paths strong { display: block; color: var(--gold); font-size: 1.1rem; }
+.paths em { display: block; font-style: normal; font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; color: #dde3ef; margin-bottom: .3rem; }
+.paths strong { display: block; color: var(--gold); font-size: 1.15rem; line-height: 1.3; margin-bottom: .2rem; }
 .paths span { font-size: 1rem; color: #dde3ef; }
 
 /* About */
@@ -98,18 +99,50 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
 .skills-title { margin-bottom: .5rem; }
 
 /* Contact */
-.contact { text-align: center; max-width: 46rem; }
-.email { font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 700; margin: 1.5rem 0; }
-.links { list-style: none; padding: 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem 2rem; }
+.contact > * { max-width: 40rem; }
+.email { margin: 2rem 0 1rem; }
+.email a { font-weight: 700; }
+.links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem 2rem; }
 
 .site-footer { background: var(--navy); color: #dde3ef; padding: 1.5rem 0; font-size: .95rem; }
 .site-footer p { margin: 0; }
 
 @media (max-width: 800px) {
-  .about, .feature, .project { grid-template-columns: 1fr; gap: 1.5rem; }
+  .about, .feature, .split { grid-template-columns: 1fr; gap: 1.5rem; }
   .about figure { max-width: 380px; }
   .site-header { position: static; }
 }
-.edu { padding-left: 1.2rem; margin: 0 0 2.5rem; }
+.edu { padding-left: 1.2rem; margin: 1rem 0 0; }
 .edu li { margin-bottom: .5rem; }
-.stats { grid-template-columns: 1fr 1fr; }
+.intro { max-width: 46rem; margin: -.5rem 0 1.5rem; }
+
+/* Buttons */
+.button { display: inline-block; background: var(--navy); color: #fff; font: inherit; font-weight: 700; text-decoration: none; padding: .7rem 1.3rem; border: 2px solid var(--navy); border-radius: 999px; cursor: pointer; }
+.button:hover, .button:focus-visible { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+.quiet { margin-left: 1rem; font-size: 1rem; }
+
+/* Peer Party Protocol and CurbCutter */
+.protocol { border-left: 6px solid var(--gold); }
+.split { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2.5rem; align-items: start; }
+.cards.stack { grid-template-columns: 1fr; }
+
+/* Click-to-open sections */
+details { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 1rem; }
+summary { cursor: pointer; font-weight: 700; font-size: 1.15rem; color: var(--navy); padding: 1rem 1.3rem; border-radius: var(--radius); }
+summary:hover { background: var(--band); }
+details[open] > summary { border-bottom: 1px solid var(--line); border-radius: var(--radius) var(--radius) 0 0; }
+details > :not(summary) { margin: 1.5rem 1.3rem; }
+details .timeline { margin-left: 1.8rem; }
+.wip { margin-bottom: 2.5rem; max-width: 46rem; }
+.wip:last-child { margin-bottom: 0; }
+.wip details { margin-top: 1rem; }
+.wip summary { font-size: 1rem; }
+
+/* Contact form */
+form { display: grid; gap: .4rem; margin-top: 1.5rem; }
+label { font-weight: 700; margin-top: .8rem; }
+input, select, textarea { font: inherit; padding: .7rem .8rem; border: 2px solid #8a93a8; border-radius: 10px; background: #fff; color: var(--ink); width: 100%; }
+input:focus, select:focus, textarea:focus { outline: 3px solid var(--gold); outline-offset: 2px; border-color: var(--navy); }
+form .button { justify-self: start; margin-top: 1.2rem; }
+.hint { color: var(--muted); font-size: .95rem; margin: .4rem 0 0; }
+.tags li, .card, .feature > *, .split > * { min-width: 0; overflow-wrap: anywhere; }
