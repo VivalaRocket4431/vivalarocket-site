@@ -133,3 +133,10 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
 /* How-to guides */
 ul.cards { list-style: none; padding: 0; margin: 0; }
 .lede a { color: var(--gold); }
+
+/* Hero photo */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1.3fr); gap: 2.5rem; align-items: center; margin-bottom: 2.5rem; }
+.hero-grid .lede { margin-bottom: 0; }
+.hero-photo { margin: 0; }
+.hero-photo figcaption { color: #dde3ef; }
+@media (max-width: 800px) { .hero-grid { grid-template-columns: 1fr; } .hero-photo { max-width: 320px; } }
