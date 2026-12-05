@@ -110,3 +110,26 @@ figcaption { color: var(--muted); font-size: .9rem; margin-top: .5rem; }
   .about figure { max-width: 380px; }
   .site-header { position: static; }
 }
+
+/* Outside of the Bots reference sheet */
+.eyebrow.dark { color: var(--navy-2); }
+.subtitle { color: var(--muted); font-size: 1.2rem; margin: -1rem 0 1.5rem; }
+.flow { list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; gap: .5rem; counter-reset: flow; }
+.flow li { counter-increment: flow; background: var(--navy); color: #fff; border-radius: 999px; padding: .35rem 1rem; font-weight: 700; font-size: 1rem; }
+.flow li::before { content: counter(flow) " · "; color: var(--gold); }
+.callout { font-size: 1.25rem; font-weight: 700; color: var(--navy); margin: 0 0 2rem; }
+.sheet { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 1.5rem; }
+.sheet-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; }
+.sheet-card h3 { display: flex; align-items: center; gap: .6rem; margin-bottom: .75rem; }
+.sheet-card h4 { font-size: 1.1rem; color: var(--navy); margin: 1rem 0 .4rem; }
+.sheet-card ol { margin: 0; padding-left: 1.3rem; }
+.sheet-card ol li { margin-bottom: .4rem; }
+.num { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--gold); color: var(--navy); font-size: 1.05rem; }
+.template { display: grid; grid-template-columns: auto 1fr; gap: .3rem 1rem; margin: 0; }
+.template dt { font-weight: 700; color: var(--navy); text-transform: uppercase; font-size: .85rem; letter-spacing: .06em; padding-top: .2rem; }
+.template dd { margin: 0; }
+.quote { margin: 0; padding-left: 1rem; border-left: 3px solid var(--gold); }
+
+/* How-to guides */
+ul.cards { list-style: none; padding: 0; margin: 0; }
+.lede a { color: var(--gold); }
